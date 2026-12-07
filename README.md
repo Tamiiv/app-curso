@@ -133,6 +133,7 @@ Notas del plan gratuito:
 - [Temario](docs/03-temario.md)
 - [Roadmap](docs/04-roadmap.md)
 - [Operaciones: deploy, backups y monitoreo](docs/06-operaciones.md)
+- [Arranque y cierre en local](docs/08-arranque-local.md)
 
 ## Licencia
 
